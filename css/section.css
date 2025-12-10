@@ -1,0 +1,1148 @@
+/*universal styling*/
+*{
+    margin: 0;
+    padding: 0;
+    font-family: serif;
+}
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+button{
+    background-color: rgb(45, 127, 235);
+    color: white;
+    border: none;
+    height: 2.5rem;
+    width: 10rem;
+    border-radius: 2rem;
+    padding: 0.5rem 2rem;
+    cursor: pointer;
+}
+button:active{
+    transform: translateY(1px);
+    box-shadow: 0 0 0.5rem rgb(138, 132, 226);
+}
+h1{
+    font-size: 2rem;
+    color:#252B42;
+    font-weight: 200;
+}
+p{
+    color: #374754;
+    font-size: 1.25rem;
+}
+/*End universal styling*/
+
+/*header section*/
+.header-section{
+    height: 35rem;
+    background-image: url("/images/image1.jpg");
+    background-size: 100% 110%;
+    clip-path: polygon(0 0,100% 0,100% 80%,50% 100%,0% 80%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.shadow{
+    height: 35rem;
+    background-color: rgba(22, 22, 22, 0.523);
+    backdrop-filter: blur(0px);
+    clip-path: polygon(0 0,100% 0,100% 80%,50% 100%,0% 80%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.nav-bar{
+    display: flex;
+    margin-top: 2rem;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1rem;
+    width: 100%;
+    height: 10vh;
+    gap: 10rem;
+}
+.nav-bar-tag{
+    display: flex;
+    width: 50%;
+    justify-content: space-evenly;
+    font-size: medium;
+}
+.nav-bar-tag a{
+    color:#FFFFFF;
+    text-decoration: none;
+    height: 100%;
+}
+.nav-bar-tag a:hover{
+    text-decoration: underline 1px solid white;
+}
+#Smlist li a i{
+    color:white;
+}
+.logo{
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+.logo:hover{
+    cursor: pointer;
+}
+#logo-figma{
+    text-decoration: overline 2px magenta;
+}
+#logo-span{
+    color: rgb(16, 177, 231);
+}
+.nav-bar-icons{
+    width: 10%;
+}
+.nav-bar-icons a{
+    width: 10%;
+}
+#Smlist{
+    display: flex;
+    width: 100%;
+    list-style: none;
+    justify-content: space-evenly;
+}
+/*end header section*/
+
+/* Figma section */
+.figma-section{
+    margin-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    color: white;
+}
+.figma-section h1{
+    font-size: 3rem;
+    margin-top: 6%;
+    width: 29rem;
+    color: white;
+    text-align: center;
+}
+.figma-section p{
+    text-align: center;
+    color: #FFFFFF;
+    width: 29rem;
+}
+.figma-section button{
+    margin-top: 2.3rem;
+}
+/* End Figma section */
+
+/* feature section */
+.feature-section{
+   margin-top: 5%;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap:5rem;
+}
+.feature-div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.feature-div p{
+    margin-top: 0.7rem;
+    width: 22rem;
+    text-align: center;
+}
+.feature-design-div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+.design:hover{
+    box-shadow: 0 0 9px rgb(77, 76, 76);
+    cursor: pointer;
+}
+.design{
+    width: 12rem;
+    height: 15rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    text-align: center;
+    box-shadow: 0 0 5px rgb(77, 76, 76);
+    border-radius: 5%;
+}
+.design-heading{
+    width: 8rem;
+}
+.design svg {
+    height: 3rem;
+    width: 3rem;
+}
+.design h3{
+    font-weight: 700;
+    color:rgb(35, 34, 34);
+    font-size: 1.2rem;
+}
+
+.feature-data{
+    font-size: 1rem;
+    color:rgb(91, 89, 89);
+}
+/* End feature section */
+
+/* video section */
+.video-section{
+    position: relative;
+    height: 30rem;
+    width: 80%;
+    background-size: cover;
+    cursor: pointer;
+}
+.play-icon{
+   height: 6rem;
+   width: 6rem;
+   background-image: url(/images/play\ button.png);
+   background-size: cover;
+   position: absolute;
+   top: 40%;
+   left: 45%;
+   cursor: pointer;
+}
+.video-section video{
+    border-radius: 2rem;
+    height: 100%;
+    width: 100%;
+}
+/* End video section */
+
+
+/* organize-lightning section */
+.organize-section{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 5rem;
+    height: 90vh;
+}
+.organize-div{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap:5rem;
+}
+.organize-text{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.organize-text h1{
+    width: 17rem;
+}
+.organize-text p{
+    width: 20rem;
+}
+.pc-image{
+    height: 13rem;
+    width: 25%;
+}
+.pc-image img{
+    width: 100%;
+    height: 100%
+}
+.lightning-div{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+}
+.mail-image{
+    height: 13rem;
+    width: 23%;
+}
+.mail-image img{
+    width: 100%;
+    height: 100%
+}
+.lightning-text h6{
+    font-size: 0.8rem;
+    color: #252B42;
+}
+.lightning-text h1{
+    margin-top: 0.5rem;
+    width: 15rem;
+    margin-bottom: 1.5rem;
+}
+.lightning-text p{
+    color:#374754;
+    font-size: 0.8rem;
+}
+.lightning-text input{
+    width: 12rem;
+    height: 0.7rem;
+    background-color: #F4F4F4;
+    border: 0.2rem solid #F4F4F4;
+    border-radius: 1.4rem;
+    padding: 0.6rem;
+    margin-top: 1rem;
+}
+.lightning-text input:focus{
+    outline: none;
+    border: 0.1rem solid  hsl(209, 64%, 83%);
+}
+/* End organize-lightning section */
+
+/* partners section */
+.partners-section{
+    height: 70vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 4rem;
+}
+.partners-section h1{
+    margin-bottom: 0.7rem;
+}
+.partners-section p{
+    width: 23rem;
+    margin-top: -3%;
+}
+.partners-logos{
+    width: 55%;
+    height: 40%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.partners-logos div{
+    display: flex;
+    flex-direction: column;
+   border: 1px solid #ccc;
+   height: 50%;
+   gap: 0.3rem;
+   justify-content: center;
+   align-items: center;
+}
+.logo5{
+    width: 30%;
+}
+.partners-logos div span{
+    font-size: 0.9rem;
+    color: gray;
+    width: 10rem;
+}
+.partners-logos div img{
+  height: 50%;
+  width: 60%;
+}
+/* End partners section */
+
+/* testimonials section */
+#testimonials {
+    gap: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .slider {
+    width: 60%;
+    height: 20rem;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s ease ease-in;
+    overflow: hidden;
+  }
+  .slide {
+    height: 90%;
+    width: 100%;
+    padding: 0 2rem;
+    text-align: center;
+    position: absolute;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    transition: 1s ease-in;
+  }
+  .slide p{
+    width: 45rem;
+  }
+  .ibmlogo {
+    height: 3rem;
+    width: 18%;
+  }
+  .ibmlogo img {
+    height: 100%;
+    width: 100%;
+  }
+  .devloperbox {
+    height: 30%;
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .developerimg {
+    border: 1px solid black;
+    height: 50%;
+    width: 11%;
+    border: none;
+    border-radius: 50%;
+    background-image: url(/images/jhon.png);
+    background-size: cover;
+  }
+  #dev-detail {
+    display: flex;
+    width: 20%;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  #dev-detail h3 {
+    font-size: 1rem;
+    font-weight: 200;
+  }
+  #dev-detail p {
+    font-size: 0.7rem;
+    font-weight: 100;
+    color: rgb(128, 126, 126);
+  }
+  .dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    height: 3rem;
+    width: 30%;
+  }
+  .dot {
+    position: relative;
+    bottom: 2rem;
+    height: 30%;
+    width: 3%;
+    border-radius: 50%;
+    background-color: rgb(9, 106, 185);
+    cursor: pointer;
+  }
+  .dot.active {
+    background-color: rgba(232, 232, 232, 1);
+  }
+  /* End testimonials section */
+
+/* pricing section */
+ .pricing-section{
+    display: flex;
+    flex-direction: column;
+    height: 93vh;
+    background-color:#252B42;
+    gap: 3rem;
+    padding: 1rem;
+ }
+ .pricing-data{   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.pricing-data h1{
+    color: #fff;
+}
+ .pricing-data p{
+    margin-top: 0.7rem;
+    text-align: center;
+    color: #FFFFFF;
+    width: 23rem;
+ }
+ .orders{
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    text-align: center;
+ }
+.box{
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   align-items: center;
+   gap: 0.6rem;
+   height: 29rem;
+   width: 17rem;
+   background-color: white;
+   border-radius: 1rem;
+   cursor: pointer;
+ }
+ .box:hover{
+    box-shadow: 0 0 1rem white;
+ }
+ .box p{
+    font-size: 1rem;
+    width: 8rem;
+ }
+ .box h2{
+    color: #252B42;
+ }
+ .box h1{
+    font-size: 3rem;
+ }
+  .pricing-feature{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .pricing-feature p{
+    font-size: 1rem;
+ }
+ .per-month{
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+ }
+ .standard{
+    height: 32.5rem;
+    background-color: #2091F9;
+ }
+ .standard button{
+    background-color: white;
+    color: #2091F9;
+ }
+
+.price{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.standard h2,
+.standard p,
+.pri h1,
+.per span,
+.pricing-fea
+{
+    color: white;
+
+}
+/* End pricing section */
+
+/* contact section */
+.contact-section{
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  height: 70vh;
+  align-items: center;
+  padding: 0 2rem 2rem 2rem;
+  gap: 1.5rem;
+  background-color: white;
+}
+.contact-section p{
+    width: 22rem;
+}
+.contact-format{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    height: 80%;
+}
+.contact-form{
+    border: 2px solid #DDDDDD;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 2rem;
+}
+.contact-form:hover{
+    box-shadow: 0 0 9px rgb(77, 76, 76);
+}
+.contact-form input{
+    background-color: #F5F5F5;
+    height: 1.5rem;
+    padding-left: 0.3rem;
+    width: 12rem;
+    border: 0.1rem solid #E8E8E8;
+    border-radius: 1rem;
+}
+.contact-form input:focus{
+    outline: none;
+    border: 0.1rem solid  hsl(209, 64%, 83%);
+}
+.textarea{
+    background-color: #F5F5F5;
+    border-radius: 1rem;
+    padding-left: 0.3rem;
+    padding-top: 0.3rem;
+}
+.textarea:focus{
+    outline: none;
+    border: 0.1rem solid hsl(209, 64%, 83%);
+}
+.contact-form button{
+    width: 7rem;
+}
+/* Model styles */
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal-content{
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.modal-content p{
+    margin-bottom: 1rem;
+}
+.modal-content button{
+    padding: 0.5rem 1rem;
+    background-color: #2091F9;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+.modal-content button:hover{
+    background-color: #1a73e8;
+}
+.hide{
+    display: none;
+}
+.button-active{
+    transform: scale(0.9);
+    box-shadow: 0 5px 10px rgba(14, 14, 14, 0.5);
+}
+/* End Model styles */
+.contact-map{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+.united-state{
+    width: 14rem;;
+}
+.map-icons{
+    display: flex;
+    gap: 2rem;
+}
+.map-data{
+    display: flex;
+    flex-direction: column;
+}
+.map-data a{
+    text-decoration: none;
+}
+.map-image{
+    position: relative;
+    height: 17rem;
+    width: 85%;
+    left: 10%;
+}
+.map-image iframe{
+    height: 100%;
+    width: 100%;
+}
+.map-data div{
+    display: flex;
+    flex-direction: column;
+}
+.map-data i{
+    font-size: 1rem;
+    color: #2091F9;
+}
+.map-data span{
+    color:#374754;
+    font-size: 0.8rem;
+}
+.socialmedia-icons i{
+    cursor: pointer;
+}
+.socialmedia-icons{
+    display: flex;
+    gap: 1rem;
+    font-size: 1.5rem;
+    color: #2091F9;
+}
+/* End contact section */
+
+/* footer section */
+.footer-section{
+    background-color: #252B42;
+    color: white;
+    font-size: 1.25rem;
+    min-height: 40vh; 
+    display: flex;
+}
+.footer-arrange{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.footer-data{
+    width: 65%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+.footer-data div ul{
+   list-style: none;
+}
+.footer-data div a{
+    color:#FFFFFF;
+    text-decoration: none;
+    font-size: 0.8rem;;
+}
+.footer-data div li a:hover{
+    color: #2091F9;
+}
+.footer-data h3{
+    height: 1rem;
+    margin-bottom: 0.5rem;
+}
+.contact-info{
+    display: flex;
+    gap: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: baseline;
+}
+.socialmedia{
+    display: flex;
+    gap: 2rem;
+}
+.socialmedia i {
+    font-size: 1.5rem;
+}
+.info span{
+    font-size: 0.8rem;
+}
+.info a{
+    text-decoration: none;
+    color: #FFFFFF;
+}
+.hide{
+    display: none;
+}
+.socialmedia i{
+    cursor: pointer;
+}
+/* End footer section */
+
+
+/* Media Queries min-width: 1281*/
+
+@media (min-width: 1281px) {
+    .partners-logos{
+        height: 35%;
+    }
+    .partners-logos div{
+     height: 50%;
+    }
+    .logo5{
+        width: 27%;
+    }
+    #dev-detail{
+        width: 23%;
+    }
+    .contact-form button{
+        width: 6rem;
+    }
+    .contact-section p{
+        width: 20rem;
+      }
+      .slide p {
+        width: 36rem;
+        /* font-size: 1.25rem; */
+      }
+ }
+/* Media Queries min-width: 1025px and max-width: 1280px*/
+@media (min-width: 1024px) and (max-width: 1280px) {
+.lightning-text button {
+     width: 6rem;
+    padding: 0 1rem;
+    }
+    .partners-logos{
+        height: 35%;
+        width: 70%;
+    }
+    .partners-logos div{
+     height: 50%;
+    }
+    .logo5{
+        width: 27%;
+    }
+    .developerimg{
+        height: 50%;
+        width: 15%;
+    }
+    #dev-detail{
+        width: 27%;
+    }
+    .dots{
+        height: 2rem;
+    }
+    .contact-form button{
+        width: 4rem;
+        padding: 0 1rem;
+    }
+    .slide p {
+        width: 36rem;
+        /* font-size: 1.25rem; */
+      }
+  .contact-section p{
+    width: 31%;
+  }
+}
+/* Media Queries min-width: 767px and max-width: 1024px*/
+
+@media (min-width: 767px) and (max-width: 1024px) {
+    
+    .figma-section{
+        margin-top: 1rem;
+    }
+    .header-section{
+        height: 30rem;
+    }
+    .figma-section h1{
+    width: 30rem;
+    }
+    .figma-section p{
+        width: 29rem;
+    }
+    .feature-section{
+        margin-top: 3%;
+    }
+    .feature-div p{
+        width: 18rem;
+    }
+    .feature-design-div{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+    }
+    .design{
+        width: 10rem;
+        height: 12rem;
+    }
+    .design-heading{
+        width: 7rem;
+    }
+    .design svg {
+        height: 2rem;
+        width: 2rem;
+    }
+    .contact-form button{
+        width: 5rem;
+        padding: 0 1rem;
+    }
+    .box {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.6rem;
+        height: 29rem;
+        width: 17rem;
+   }
+   .standard{
+    height: 32.5rem;
+    background-color: #2091F9;
+    width: 17rem;
+   }
+   .developerimg{
+        height: 50%;
+        width: 20%;
+    }
+    #dev-detail{
+        width: 34%;
+    }
+    .slide p {
+        width: 25rem;
+    }
+    .dots{
+        height: 2rem;
+        width: 40%;
+    }
+    .organize-div{
+        gap: 4rem;
+        margin-top: -5%;
+    }
+    .lightning-div{
+        gap: 4rem;
+    }
+    .mail-image{
+        height: 13rem;
+        width: 30%;
+    }
+   .lightning-text button{
+    height: 2.5rem;
+    width: 7rem;
+    padding: 0.5rem 1rem;
+    }
+    .lightning-text input{
+        width: 10rem;
+        height: 1.2rem;
+    }
+    .pc-image{
+        height: 13rem;
+        width: 30%;
+    }
+    .partners-logos{
+        height: 35%;
+        width: 90%;
+    }
+    .logo5{
+        width: 27%;
+    }
+    .partners-logos div{
+        height: 50%;
+    }
+}
+
+/* Media Queries min-width: 481px and max-width: 766px*/
+@media (min-width: 480px) and (max-width: 766px) {
+    .nav-bar-tag a{
+        font-size: 0.5rem;
+    }
+    #Smlist{
+        gap: 3px;
+    }
+    .header-section{
+        height: 25rem;
+    }
+    .shadow{
+        height: 25rem;
+    }
+    p{
+        font-size: 1.1rem;
+    }
+    h1{
+        font-size: 1.5rem;
+    }
+    .figma-section h1{
+        font-size: 2rem;
+        width: 22rem;
+    }
+    .figma-section{
+        margin-top: 1rem;
+    }
+    .figma-section p{
+        width: 25rem;
+    }
+    .united-state{
+        width: 20rem;
+    }
+    .feature-design-div{
+        gap: 1rem;
+    }
+    .design{
+        width: 5.5rem;
+        height: 13rem;
+    }
+    .design h3{
+        font-size: 1rem;
+    }
+    .design svg {
+        height: 2rem;
+        width: 2rem;
+    }
+    .design p{
+        font-size: 0.8rem;
+    }
+    .video-section{
+        margin-top: -5rem;
+        height: 22rem;
+    }
+    .play-icon{
+        height: 4rem;
+        width: 4rem;
+        top: 45%;
+        left: 45%;
+    }
+    .organize-section{
+        margin-top: -3rem;
+        gap: 2rem;
+    }
+    .organize-text{
+        width: 55%;
+    }
+    .organize-text p{
+        width: 15rem;
+    }
+    .organize-text button{
+        width: 8rem;
+        padding: 0.5rem 1rem;
+    }
+    .organize-div{
+        gap: 1rem;
+        padding: 2rem;
+    }
+    .pc-image{
+        height: 10rem;
+        width: 30%;
+    }
+    .lightning-div{
+        gap: 2.5rem;
+        padding: 2rem;
+    }
+    .mail-image{
+        height: 13rem;
+        width: 50%;
+    }
+    .lightning-text input{
+        width: 8rem;
+        height: 1rem;
+    }
+    .lightning-text button{
+        height: 2.5rem;
+        width: 4rem;
+        padding: 0.5rem 0rem;
+    }
+    .partners-logos{
+        height: 30%;
+        width: 90%;
+    }
+    .logo1,
+    .logo2,
+    .logo3,
+    .logo4,
+    .logo6,
+    .logo7,
+    .logo8 {
+        width: 20%;
+    }
+    .partners-logos div span{
+        font-size: 0.7rem;
+    }
+    .partners-section button{
+        width: 8rem;
+        padding: 0.5rem 1rem;
+    }
+    .slide p{
+        width: 17rem;
+    }
+    #dev-detail h3{
+        width: 25rem;
+     } 
+     .devloperbox{
+        width: 50%;
+        gap: 1rem;
+     }
+    .developerimg{
+        height: 50%;
+        width: 30%;
+    }
+    #dev-detail h3{
+        font-size: 0.9rem;
+    }
+    #dev-detail p{
+        font-size: 0.7rem;
+    }
+    .dot{
+        height: 25%;
+        width: 4.8%;
+    }
+    .box h2{
+        font-size: 1.1rem;
+    }
+    .box p{
+        font-size: 0.8rem;
+    }
+    .price h1{
+        font-size: 2rem;
+    }
+    .orders{
+        gap: 1rem;
+    }
+    .box{
+        height: 19rem;
+        width: 9rem;
+        padding: 1rem 0.1rem;
+    }
+    .standard{
+        height: 22rem;
+    }
+    .pricing-section{
+        height: 75vh;
+    }
+    .pricing-feature {
+        gap: 0.8rem;
+    }
+    .orders{
+        padding: 0 2rem;
+    }
+    .pricing-feature button{
+        height: 2.5rem;
+        width: 8rem;
+    }
+    .contact-form input{
+        width: 7rem;
+    }
+    .contact-format{
+        gap: 3rem ;
+    }
+    .map-data div span{
+        font-size: 0.4rem;
+        width: 100%;
+    }
+    .map-image{
+        height: 12rem;
+        width: 90%;
+    }
+    .contact-form button{
+        width: 5rem;
+        padding: 0 1rem;
+    }
+    .map-icons{
+        gap: 0.3rem;
+    }
+    .socialmedia-icons i{
+        font-size: 1.3rem;
+    }
+    .footer-data div h3{
+        font-size: 1rem;
+    }
+    .footer-data div ul a{
+        font-size: 0.6rem;
+    }
+    .info a i{
+        font-size: 1rem;
+    }
+    .info a span{
+        font-size: 0.6rem;
+    }
+    .socialmedia div i{
+        font-size: 1.2rem;
+    }
+}
